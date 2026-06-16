@@ -204,12 +204,20 @@
     "cats": [
       6
     ],
+    "description": "Yepcomm is a Brazilian ecommerce platform.",
+    "dom": "meta[name='generator'][content='Yepcomm Tecnologia']",
     "icon": "yepcomm.png",
     "meta": {
-      "author": "Yepcomm Tecnologia",
-      "copyright": "Yepcomm Tecnologia"
+      "author": "^Yepcomm Tecnologia$",
+      "copyright": "^Yepcomm Tecnologia$",
+      "generator": "^Yepcomm Tecnologia$"
     },
-    "website": "https://www.yepcomm.com.br"
+    "pricing": [
+      "poa",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://www.yep.best"
   },
   "Yieldify": {
     "cats": [
